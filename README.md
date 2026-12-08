@@ -1,13 +1,13 @@
-# React
+# React_24BCS10255
 
 Assignments and project work for the React Native course at Scaler School of Technology.
 
-This is the dedicated course repository. All assignments live here, organised week-wise.
+This repository contains the dedicated course work, organised by week.
 
 ## Layout
 
 ```
-React/
+React_24BCS10255/
   week-01/
     campusstore-mobile-practice/   Expo + React Native + TypeScript app (Class 1 and 2 concepts)
   week-02/
@@ -16,7 +16,7 @@ React/
   ...
 ```
 
-Each week folder holds that week's assignments, one folder per assignment.
+Each week folder contains one folder per assignment.
 
 ## Running a project
 
